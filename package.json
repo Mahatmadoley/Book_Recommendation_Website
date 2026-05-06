@@ -1,3 +1,4 @@
+"homepage": "https://Mahatmadoley.github.io/Book_Recommendation_Website",
 {
   "name": "frontend",
   "private": true,
@@ -8,6 +9,8 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "lucide-react": "^0.541.0",
